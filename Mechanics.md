@@ -1,6 +1,6 @@
 # Mechanics
 
-This page also holds the color rules and the mix table (DIS-2, #25), used by programming and level design.
+This page also holds the color rules and the mix table ([DIS-2](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/48)), used by programming and level design.
 
 ## Core loop
 Explore → spot the colored obstacles → turn the discs to reveal, open or trigger an ability → reach the exit → next level.
@@ -55,7 +55,7 @@ If the secondary abilities don't make it, those colors only reveal and open. Are
 ## Player movement
 - **Basics:** walk, jump and interact (switches, keys).
 - **Game feel** _(proposal)_: variable jump height (release early = lower jump), *coyote time* (≈0.1 s to jump right after leaving a ledge) and *jump buffer* (≈0.1 s before landing). They keep the challenge in the puzzle, not in precision.
-- **Parameters** (speed, jump height, gravity): set during the blockout (DIS-3).
+- **Parameters** (speed, jump height, gravity): set during the blockout ([DIS-3](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/49)).
 
 ## Death and restart
 - **You die from:** spikes, falls and enemies.

@@ -1,6 +1,6 @@
 # Objects and hazards
 
-How each element of the level behaves (#20). The general color rules are in [[Mechanics]].
+How each element of the level behaves ([PRG-7](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/130), [PRG-9](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/145), [PRG-10](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/152)). The general color rules are in [[Mechanics]].
 
 ## Puzzle objects
 | Object | Behavior | Color variants | Interaction |

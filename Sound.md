@@ -1,6 +1,6 @@
 # Sound
 
-Sound direction: music and effects (ART-3, ART-6 and ART-7).
+Sound direction: music and effects ([SND-1](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/100) to [SND-5](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/110)).
 
 ## Adaptive music
 - **Each level has its own theme**, built on mystery and resolution.
@@ -18,24 +18,24 @@ Sound direction: music and effects (ART-3, ART-6 and ART-7).
 | Orange | Solar | Bright brass, major mode |
 
 **References:** the soundtracks of *Hue* (Alkis Livathinos), *Fez* (Disasterpeace) and *Hollow Knight* (Christopher Larkin).
-**Composer:** looking for a musician _(pending: who, and how they are credited)_.
+**Composer:** looking for an external musician ([SND-4](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/102)); if none turns up, it is done internally.
 
 ## Sound effects
 | Effect | When it plays | Issue |
 |---|---|---|
-| Disc click | Each rotation step | ART-3 |
-| Filter change | When the rotation ends | ART-3 |
-| Object turns transparent | Doors, walls and platforms of its color | ART-3 |
-| Hidden object appears | _(proposal)_ | _(no issue)_ |
-| Jump and landing | _(proposal)_ | _(no issue)_ |
-| Pick up key or disc | _(proposal)_ | _(no issue)_ |
-| Death | Spikes, fall, enemy | _(no issue)_ |
-| Victory | Reaching the exit | ART-3 |
-| Restart | Pressing R / Y | ART-3 |
-| Menus | Navigate and confirm _(proposal)_ | _(no issue)_ |
-| Ambience | Background of each level | ART-6 |
+| Disc click | Each rotation step | [SND-1](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/100) |
+| Filter change | When the rotation ends | [SND-1](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/100) |
+| Object turns transparent | Doors, walls and platforms of its color | [SND-1](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/100) |
+| Hidden object appears | _(proposal)_ | [SND-3](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/109) |
+| Jump and landing | _(proposal)_ | [SND-3](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/109) |
+| Pick up key or disc | _(proposal)_ | [SND-3](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/109) |
+| Death | Spikes, fall, enemy | [SND-3](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/109) |
+| Victory | Reaching the exit | [SND-1](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/100) |
+| Restart | Pressing R / Y | [SND-1](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/100) |
+| Menus | Navigate and confirm _(proposal)_ | [SND-3](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/109) |
+| Ambience | Background of each level | [SND-4](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/102) |
 
 ## Technical
-- **Synchronized layers** with `AudioStreamSynchronized`: all of them start together and the filter only changes their volume.
+- **Synchronized layers** ([SND-2](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/101)) with `AudioStreamSynchronized`: all of them start together and the filter only changes their volume.
 - **Fade** on filter change: _(proposal: same as the rotation animation, ≈0.25 s)_.
-- **Separate music and SFX volumes** in Settings. Balanced in ART-7.
+- **Separate music and SFX volumes** in Settings. Balanced in [SND-5](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/110).

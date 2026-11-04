@@ -1,20 +1,20 @@
 # Levels
 
-Structure, difficulty curve (#21) and disc progression (DIS-5, #28).
+Structure, difficulty curve and disc progression ([DIS-5](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/51)).
 
 ## Structure
 - **8 levels** (levels 9 and 10 are optional, only if the main content is finished and tested).
 - **Each level is a short screen** of 2–4 minutes. Dying restarts the screen.
 - **Linear progression** _(proposal)_. Is there level select? _(pending)_
-- **Solutions:** _(pending: one or several; DIS-4 says "single" and #28 says "multiple")_
+- **Solutions:** _(pending: one or several; [DIS-4](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/50) says "single" and #28 says "multiple")_
 
-## Design rules (DIS-4)
+## Design rules ([DIS-4](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/50))
 1. Each level **introduces** an idea, **tests** it in a safe space and **combines** it with what came before.
 2. Nothing new without teaching it first: the first time an object or enemy appears, the risk is low.
 3. No dead ends: you can always restart with R / Y.
 4. Each level has a template with start, exit and objects ready to place.
 
-**Review checklist** (#27): it can be solved as designed · no dead ends · it reads without text · colors are distinguishable under colorblind simulators · it lasts 2–4 minutes.
+**Review checklist** ([DIS-4](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/50)): it can be solved as designed · no dead ends · it reads without text · colors are distinguishable under colorblind simulators · it lasts 2–4 minutes.
 
 ## Difficulty curve
 | Level | New idea | Discs | Filters | Abilities _(proposal)_ | Hazards _(proposal)_ |
@@ -29,7 +29,7 @@ Structure, difficulty curve (#21) and disc progression (DIS-5, #28).
 | 8 | Final level | Both | 6 | All | All |
 | 9–10 | Extras _(out of scope)_ | Both | 6 | — | — |
 
-**Mixes needed in each level:** _(pending, filled in by level design in DIS-6 to DIS-8)_.
+**Mixes needed in each level:** _(pending, filled in by level design in [DIS-6](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/52) to [DIS-8](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/64))_.
 
 ## The left disc (level 4)
 - **Where you get it:** _(pending)_

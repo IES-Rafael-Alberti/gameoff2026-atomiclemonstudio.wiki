@@ -10,20 +10,24 @@ Architecture, engine, systems and platforms.
 ## Systems
 | System | What it does | Issue | Owner |
 |---|---|---|---|
-| `GameManager` (autoload) | Game state (playing, paused, game over, victory) and active filter | PRG-2 | @sdurutr436 |
-| `SceneManager` (autoload) | Level changes with fade to black, and screen restart | PRG-8 | @sdurutr436 |
-| `ColorState` | Position of each disc, resulting filter, and the `filter_changed(color)` signal | PRG-2, PRG-5 | @sdurutr436, @JoelDevHub |
-| `ColoredObject` | Own color; passable under its filter; hidden mode | PRG-3 | @GunterMagno |
-| Tint shader | Greyscale with no filter; scenery tint with a filter | PRG-4 | @GunterMagno |
-| Player | Movement, jump, interact, color abilities, death | PRG-1 | @JoelDevHub |
-| Disc inventory | Left disc pickup, kept between levels | PRG-6 | @JoelDevHub |
-| Puzzle elements | Doors, platforms, switches, key, exit | PRG-7 | @GunterMagno |
-| Enemies | Side-to-side patrol, color, kill on touch | _(no issue)_ | _(pending)_ |
-| Adaptive music | Layers per filter | _(no issue)_ | _(pending)_ |
-| Menus and settings | Main menu, pause, remapping, volumes | PRG-8 | @sdurutr436 |
-| Touch controls | Virtual gamepad on mobile | _(no issue)_ | _(pending)_ |
-| Colorblind mode | Color icons _(if time allows)_ | PRG-9 | @GunterMagno |
-| VFX | Filter transition, particles, fade-out | PRG-10 | @GunterMagno |
+| `GameManager` (autoload) | Game state (playing, paused, game over, victory) and active filter | [PRG-2](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/121) | @sdurutr436 |
+| `SceneManager` (autoload) | Level changes with fade to black, and screen restart | [PRG-8](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/138) | @sdurutr436 |
+| `ColorState` | Position of each disc, resulting filter, and the `filter_changed(color)` signal | [PRG-2](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/121), [PRG-5](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/124) | @sdurutr436, @JoelDevHub |
+| `ColoredObject` | Own color; passable under its filter; hidden mode | [PRG-3](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/122) | @GunterMagno |
+| Tint shader | Greyscale with no filter; scenery tint with a filter | [PRG-4](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/123) | @GunterMagno |
+| Player | Movement, jump, interact, color abilities, death | [PRG-1](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/120) | @JoelDevHub |
+| Disc inventory | Left disc pickup, kept between levels | [PRG-6](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/129) | @JoelDevHub |
+| Puzzle elements | Doors, platforms, switches, key, exit | [PRG-7](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/130) | @GunterMagno |
+| Color abilities | Weight, float, super jump and their objects | [PRG-9](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/145) | @JoelDevHub, @GunterMagno |
+| Hazards | Spikes, falls, side-to-side enemies with color, kill on touch | [PRG-10](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/152) | @JoelDevHub, @GunterMagno |
+| Adaptive music | Layers per filter | [SND-2](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/101) | @trueantonio, @JoelDevHub |
+| Menus and level flow | Main menu, pause, restart, end screen | [PRG-8](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/138) | @sdurutr436 |
+| Settings | Remapping, gamepad, volumes, fullscreen | [PRG-11](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/153) | @JoelDevHub, @GunterMagno |
+| Localization | Spanish and English, language selector | [PRG-18](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/155) | @GunterMagno, @JoelDevHub |
+| Speech bubbles | Prepared in case the story uses them | [PRG-17](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/156) | @JoelDevHub, @GunterMagno |
+| Touch controls | Virtual gamepad on mobile | [PRG-14](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/158) | @JoelDevHub, @GunterMagno |
+| Colorblind mode | Color icons _(if time allows)_ | [PRG-12](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/157) | @GunterMagno |
+| VFX | Filter transition, particles, fade-out | [PRG-13](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/154) | @GunterMagno |
 
 ## Color representation _(proposal)_
 Each primary is one bit: red = 1, yellow = 2, blue = 4. The active filter is `left_disc | right_disc`:

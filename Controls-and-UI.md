@@ -1,6 +1,6 @@
 # Controls and UI
 
-Controls, UI prototype and menu flow (#22).
+Controls, UI prototype and menu flow ([PRG-8](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/138), [PRG-11](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/153), [PRG-14](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/158)).
 
 ## Controls
 | Action | Keyboard | Gamepad (Xbox layout) | Touch |

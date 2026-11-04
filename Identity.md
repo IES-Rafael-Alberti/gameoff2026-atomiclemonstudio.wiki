@@ -1,6 +1,6 @@
 # Game identity
 
-What is set here is used by marketing (MKT-0 to MKT-4), which does not redefine it.
+What is set here is used by marketing ([MKT-0](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/111) to [MKT-4](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/118)), which does not redefine it.
 
 ## Key facts
 | Field | Value |
