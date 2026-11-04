@@ -6,7 +6,7 @@ Structure, difficulty curve and disc progression ([DIS-5](https://github.com/IES
 - **8 levels** (levels 9 and 10 are optional, only if the main content is finished and tested).
 - **Each level is a short screen** of 2–4 minutes. Dying restarts the screen.
 - **Linear progression** _(proposal)_. Is there level select? _(pending)_
-- **Solutions:** _(pending: one or several; [DIS-4](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/50) says "single" and #28 says "multiple")_
+- **Solutions:** a single solution per level is the optimal choice for the jam; levels with several solutions are a proposal ([DIS-4](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/50)).
 
 ## Design rules ([DIS-4](https://github.com/IES-Rafael-Alberti/gameoff2026-atomiclemonstudio/issues/50))
 1. Each level **introduces** an idea, **tests** it in a safe space and **combines** it with what came before.
