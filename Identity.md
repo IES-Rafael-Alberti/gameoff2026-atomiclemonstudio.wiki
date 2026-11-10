@@ -6,8 +6,8 @@ What is set here is used by marketing ([MKT-0](https://github.com/IES-Rafael-Alb
 | Field | Value |
 |---|---|
 | **Title** | ColorShift (working title, may change) |
-| **Mantra** | |
-| **Design pillars** | 1. · 2. · 3. |
+| **Mantra** | Color shift, puzzles, secrets |
+| **Design pillars** | 1. Puzzles · 2. Colors · 3. Secrets |
 | **Genre** | 2D puzzle platformer (color-shifting puzzle platformer) |
 | **Rating** | PEGI 3 (estimated): no realistic violence or sensitive content. Indie browser game made for a jam. |
 | **Platforms** | Web (itch.io) on desktop and mobile. Details in [[Programming]]. |
