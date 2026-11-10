@@ -17,7 +17,7 @@ What is set here is used by marketing ([MKT-0](https://github.com/IES-Rafael-Alb
 Someone has stolen the world's color. A bunny knight explores it with the **Chromoscope**, a viewer with two colored discs that tints whatever she looks at and reveals what the theft left hidden.
 
 - **Who stole the color and why:** _(pending)_
-- **How it ends:** _(pending)_
+- **How it ends:** with a victory screen, and possibly a final cutscene _(if time allows)_
 - **How it is told** (text, comic panels, wordless): _(pending)_
 
 ## Protagonist
@@ -33,7 +33,7 @@ Someone has stolen the world's color. A bunny knight explores it with the **Chro
 - **Mix, don't just switch:** two discs give 6 filters, each with its own ability.
 - **Hear the color:** each filter adds chords to the music.
 - **Color is also danger:** an enemy of your filter's color vanishes from sight, but it is still there.
-- **A literal *Shift*:** you play with the Shift keys, and the perspective changes with the second disc.
+- **A literal *Shift*:** you shift the color by turning the discs, and the perspective changes with the second disc.
 - **Accessible by design:** playable with one hand, fully remappable, and works with a gamepad and on touch screens.
 
 ## Similar games
